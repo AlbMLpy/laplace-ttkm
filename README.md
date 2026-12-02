@@ -124,5 +124,13 @@ all `docker` commands in this guide with `sudo`.
 If you find our work helpful, please consider citing the paper:
 
 ```bibtex
-In Progress!
+@misc{saiapin2025laplaceapproximationtensortrain,
+      title={Laplace Approximation For Tensor Train Kernel Machines In System Identification}, 
+      author={Albert Saiapin and Kim Batselier},
+      year={2025},
+      eprint={2512.02532},
+      archivePrefix={arXiv},
+      primaryClass={stat.ML},
+      url={https://arxiv.org/abs/2512.02532}, 
+}
 ```
